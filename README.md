@@ -52,6 +52,7 @@ something newer.
 
 ```bash
 make sync
+make taxonomy                          # the BirdNET taxonomy, into work/
 make models                            # GeoModel, into work/
 
 export EBIRD_API_KEY=<your-key>
@@ -59,6 +60,13 @@ export XENO_CANTO_API_KEY=<your-key>
 make iberian-peninsula
 make publish ID=iberian-peninsula      # then commit index.json, docs/coverage-map.webp and README.md
 ```
+
+`make taxonomy` is the one step that looks redundant, since a station carries a taxonomy of its
+own. It does not carry it in the wheel: a packaged station gets the taxonomy from a separate
+package, so installing `backyardchirps` from git brings the code without it. Nothing here imports
+without a taxonomy, because every species name is checked against it, so anything you run will
+download it anyway. The target only puts that first and in plain sight. It is a large file, and
+it downloads once, into `work/`.
 
 ### The two keys
 

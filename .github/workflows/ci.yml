@@ -28,5 +28,11 @@ jobs:
       - name: Install dependencies
         run: uv sync
 
+      # Nothing here imports without a taxonomy, and the station wheel does not carry one. A
+      # runner starts with an empty work/, so this downloads it. Its own step, so that a bad
+      # day at the BirdNET end does not look like a test failure.
+      - name: Download the taxonomy
+        run: make taxonomy
+
       - name: Checks
         run: make check

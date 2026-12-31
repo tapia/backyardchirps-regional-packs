@@ -59,6 +59,7 @@ british-isles: pack
 help:
 	@echo "Setup"
 	@echo "  make sync                    install dependencies"
+	@echo "  make taxonomy                download the BirdNET taxonomy into work/"
 	@echo "  make models                  download GeoModel into work/"
 	@echo "  make check                   lint, type-check and test"
 	@echo ""
@@ -81,6 +82,13 @@ help:
 .PHONY: sync
 sync:
 	uv sync
+
+# Importing the package is what fetches the taxonomy, because nothing here can import without
+# one. This target only makes that step visible, so a failed download reads as a failed
+# download rather than as a broken test suite. Anything else that runs will do it anyway.
+.PHONY: taxonomy
+taxonomy:
+	uv run python -c "import regional_packs"
 
 .PHONY: models
 models:
