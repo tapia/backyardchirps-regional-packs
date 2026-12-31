@@ -30,11 +30,11 @@
         "east": -13.1,
         "north": 29.8
       },
-      "version": "2026-09-13.2",
-      "species_count": 316,
-      "url": "https://github.com/tapia/backyardchirps-regional-packs/releases/download/canary-islands-2026-09-13.2/canary-islands-2026-09-13.2.tar.zst",
-      "sha256": "490692d229a61a061e4bedfd2eb84e9364129c572da409709c9ac98fd1b5f78e",
-      "size_bytes": 3154629
+      "version": "2026-12-31",
+      "species_count": 357,
+      "url": "https://github.com/tapia/backyardchirps-regional-packs/releases/download/canary-islands-2026-12-31/canary-islands-2026-12-31.tar.zst",
+      "sha256": "c12b52d6d9834667a015a864e63aaa604d8b24aa9806588a28fec0e1b8826d9e",
+      "size_bytes": 3189007
     },
     {
       "id": "france",
@@ -73,5 +73,5 @@
       "size_bytes": 177421170
     }
   ],
-  "updated": "2026-09-13"
+  "updated": "2026-12-31"
 }
