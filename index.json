@@ -12,11 +12,11 @@
         "east": 2.1,
         "north": 61.1
       },
-      "version": "2026-09-13.2",
-      "species_count": 475,
-      "url": "https://github.com/tapia/backyardchirps-regional-packs/releases/download/british-isles-2026-09-13.2/british-isles-2026-09-13.2.tar.zst",
-      "sha256": "b4fae979d386a68a0033a0a9584a4d119822f30887739834cafee3af2af3bc6f",
-      "size_bytes": 81336124
+      "version": "2026-12-31",
+      "species_count": 449,
+      "url": "https://github.com/tapia/backyardchirps-regional-packs/releases/download/british-isles-2026-12-31/british-isles-2026-12-31.tar.zst",
+      "sha256": "1b3406eeed3fd433127fe6f0b9260cd1e21b90ea0892fe9aa24ca2dc0d643e2f",
+      "size_bytes": 82627044
     },
     {
       "id": "canary-islands",
@@ -48,11 +48,11 @@
         "east": 8.3,
         "north": 51.2
       },
-      "version": "2026-09-13.2",
-      "species_count": 521,
-      "url": "https://github.com/tapia/backyardchirps-regional-packs/releases/download/france-2026-09-13.2/france-2026-09-13.2.tar.zst",
-      "sha256": "59e4332763d03d9d2650358073846c06300abcfc134be50b58f18c916f904dae",
-      "size_bytes": 171544734
+      "version": "2026-12-31",
+      "species_count": 489,
+      "url": "https://github.com/tapia/backyardchirps-regional-packs/releases/download/france-2026-12-31/france-2026-12-31.tar.zst",
+      "sha256": "4edfd518a444a8e6139229f1ee849f8fe95f149924f2a33253a2a5580c3aa6fc",
+      "size_bytes": 174718433
     },
     {
       "id": "iberian-peninsula",
@@ -66,11 +66,11 @@
         "east": 5.4,
         "north": 44.9
       },
-      "version": "2026-09-13.2",
-      "species_count": 524,
-      "url": "https://github.com/tapia/backyardchirps-regional-packs/releases/download/iberian-peninsula-2026-09-13.2/iberian-peninsula-2026-09-13.2.tar.zst",
-      "sha256": "fcf7ce92819858ccc4dfd52ea1ee67622ffcd095037ed867dcd855c09adcb30c",
-      "size_bytes": 177421170
+      "version": "2026-12-31",
+      "species_count": 489,
+      "url": "https://github.com/tapia/backyardchirps-regional-packs/releases/download/iberian-peninsula-2026-12-31/iberian-peninsula-2026-12-31.tar.zst",
+      "sha256": "34c6f9acb7d78a26074484f4256bae2fe100fd4e8ae121ce49108a0bba25a1c2",
+      "size_bytes": 179750923
     }
   ],
   "updated": "2026-12-31"
